@@ -9,3 +9,6 @@ Sorting algorithms in C with their time complexities.
 | `sort.h` | Header file: prototypes and data structure |
 | `0-bubble_sort.c` | Bubble sort algorithm |
 | `0-O` | Big O of Bubble sort |
+| `1-insertion_sort_list.c` | Insertion sort algorithm on a doubly linked list |
+| `1-O` | Big O of Insertion sort |
+
