@@ -11,4 +11,5 @@ Sorting algorithms in C with their time complexities.
 | `0-O` | Big O of Bubble sort |
 | `1-insertion_sort_list.c` | Insertion sort algorithm on a doubly linked list |
 | `1-O` | Big O of Insertion sort |
-
+| `2-selection_sort.c` | Selection sort algorithm |
+| `2-O` | Big O of Selection sort |
