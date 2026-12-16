@@ -13,3 +13,5 @@ Sorting algorithms in C with their time complexities.
 | `1-O` | Big O of Insertion sort |
 | `2-selection_sort.c` | Selection sort algorithm |
 | `2-O` | Big O of Selection sort |
+| `3-quick_sort.c` | Quick sort algorithm (Lomuto partition) |
+| `3-O` | Big O of Quick sort |
